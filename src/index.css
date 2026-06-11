@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #fada9e;
+  --color-primary-dark: #f6c46a;
+  
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+
+  --font-sans: "Quicksand", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-[#dde9f2] text-[#161616] text-base;
+  }
+  button, a, textarea, input {
+    font-family: inherit;
+  }
+}
